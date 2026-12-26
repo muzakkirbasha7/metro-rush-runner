@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Metro Rush Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="hud">
+      <div><span>Score</span><strong id="score">0</strong></div>
+      <div><span>Coins</span><strong id="coins">0</strong></div>
+      <div><span>Speed</span><strong id="speed">1x</strong></div>
+      <div><span>Best</span><strong id="best">0</strong></div>
+    </header>
+    <div class="stage">
+      <canvas id="game" width="430" height="610" aria-label="Metro Rush Runner game"></canvas>
+      <div id="overlay" class="overlay">
+        <h1>Metro Rush</h1>
+        <p>Swipe left/right to change lane. Swipe up to jump, down to slide. Dodge trains, grab coins, and keep running!</p>
+        <button id="startButton" type="button">Start running</button>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="pauseButton" type="button">Pause</button>
+      <button id="restartButton" type="button">Restart</button>
+    </div>
+    <p class="hint">Phone: swipe &nbsp;•&nbsp; Keyboard: ← → ↑ ↓ or WASD &nbsp;•&nbsp; Space: pause</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
